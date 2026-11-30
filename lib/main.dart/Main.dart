@@ -25,7 +25,7 @@ class NoriasApp extends StatelessWidget {
       ),
       home: const Directionality(
         textDirection: TextDirection.rtl,
-        child: DashboardScreen(),
+        child: RoomsScreen(),
       ),
     );
   }
